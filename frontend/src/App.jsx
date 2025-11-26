@@ -11,8 +11,7 @@ function App() {
     const [error, setError] = useState("");
     const [samples, setSamples] = useState([]);
 
-   const backendBaseUrl = "https://fraudshield-axs3.onrender.com";
-
+    const backendBaseUrl = "https://fraudshield-axs3.onrender.com";
 
     // 🔹 helper: fetch history from backend (/api/fraud/history)
     const fetchHistory = async () => {
