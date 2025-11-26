@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 import java.util.Map;
-
+@CrossOrigin(origins = "https://fraudshield-1-3h3r.onrender.com")
 @RestController
 @RequestMapping("/api/fraud")
 public class FraudController {
