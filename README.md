@@ -9,3 +9,17 @@ It includes a Java Spring Boot backend, H2 database, and a React + Vite frontend
 | 🗄️ **Database**           | <img src="https://skillicons.dev/icons?i=mysql" height="40" /> *(using H2 in-memory)* | Stores evaluated transaction history                            |
 | 🚀 **DevOps / Deployment** | <img src="https://skillicons.dev/icons?i=docker,render,github" height="40" />         | Docker backend deploy, static frontend deploy                   |
 | 🛠️ **Other Tools**        | <img src="https://skillicons.dev/icons?i=postman,git" height="40" />                  | API testing, version control                                    |
+
+🗂 Recent Transactions Dashboard
+
+Each evaluation is stored in a database and displayed on the frontend:
+
+Amount
+
+Merchant
+
+Location
+
+Last 4 digits
+
+Risk score + level
