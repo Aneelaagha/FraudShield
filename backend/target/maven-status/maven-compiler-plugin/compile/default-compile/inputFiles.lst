@@ -1,0 +1,8 @@
+/Users/aneelaagha/Downloads/fraudshield-app/backend/src/main/java/com/fraudshield/FraudshieldApplication.java
+/Users/aneelaagha/Downloads/fraudshield-app/backend/src/main/java/com/fraudshield/config/CorsConfig.java
+/Users/aneelaagha/Downloads/fraudshield-app/backend/src/main/java/com/fraudshield/controller/FraudController.java
+/Users/aneelaagha/Downloads/fraudshield-app/backend/src/main/java/com/fraudshield/dto/FraudResult.java
+/Users/aneelaagha/Downloads/fraudshield-app/backend/src/main/java/com/fraudshield/dto/TransactionRequest.java
+/Users/aneelaagha/Downloads/fraudshield-app/backend/src/main/java/com/fraudshield/model/TransactionRecord.java
+/Users/aneelaagha/Downloads/fraudshield-app/backend/src/main/java/com/fraudshield/repository/TransactionRecordRepository.java
+/Users/aneelaagha/Downloads/fraudshield-app/backend/src/main/java/com/fraudshield/service/FraudScoringService.java

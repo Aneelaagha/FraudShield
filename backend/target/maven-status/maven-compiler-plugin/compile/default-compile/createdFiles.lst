@@ -1,0 +1,9 @@
+com/fraudshield/dto/TransactionRequest.class
+com/fraudshield/model/TransactionRecord.class
+com/fraudshield/FraudshieldApplication.class
+com/fraudshield/config/CorsConfig.class
+com/fraudshield/repository/TransactionRecordRepository.class
+com/fraudshield/controller/FraudController.class
+com/fraudshield/dto/FraudResult.class
+com/fraudshield/service/FraudScoringService.class
+com/fraudshield/config/CorsConfig$1.class
