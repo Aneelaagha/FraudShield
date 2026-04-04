@@ -8,6 +8,7 @@ import com.fraudshield.service.FraudScoringService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 @CrossOrigin(origins = "https://fraudshield-1-3h3r.onrender.com")
@@ -39,8 +40,14 @@ public class FraudController {
     }
 
     // ⭐ New: history endpoint backed by the DB
+
     @GetMapping("/history")
     public List<TransactionRecord> history() {
-        return transactionRecordRepository.findAll();
+        try {
+            return transactionRecordRepository.findAll();
+        } catch (Exception e) {
+            e.printStackTrace();
+            return new ArrayList<>(); // fallback instead of crash
+        }
     }
 }
