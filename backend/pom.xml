@@ -18,6 +18,7 @@
 
     <properties>
         <java.version>21</java.version>
+        <onnxruntime.version>1.17.0</onnxruntime.version>
     </properties>
 
     <dependencies>
@@ -61,6 +62,13 @@
             <groupId>com.h2database</groupId>
             <artifactId>h2</artifactId>
             <scope>runtime</scope>
+        </dependency>
+
+        <!-- ONNX Runtime for ML-based fraud scoring -->
+        <dependency>
+            <groupId>com.microsoft.onnxruntime</groupId>
+            <artifactId>onnxruntime</artifactId>
+            <version>${onnxruntime.version}</version>
         </dependency>
 
     </dependencies>
